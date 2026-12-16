@@ -1,0 +1,6 @@
+# Netlify: drag-and-drop this folder at https://app.netlify.com/drop, or connect the repo.
+[build]
+  publish = "."
+  command = "node --test tests/"
+
+# Security headers are read from the _headers file.

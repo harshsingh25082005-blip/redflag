@@ -1,0 +1,13 @@
+{
+  "name": "redflag",
+  "version": "1.0.0",
+  "description": "Private, on-device scam checker for messages, links and QR codes.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs . 5173",
+    "test": "node --test tests/"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
