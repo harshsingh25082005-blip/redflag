@@ -27,14 +27,9 @@ Scam texts are now one of the most common crimes worldwide: fake parcel fees, to
 
 RedFlag is a static site with no build step. Any static host works.
 
-**GitHub Pages**
-```bash
-git init && git add . && git commit -m "RedFlag"
-gh repo create redflag --public --source=. --push
-```
-Then go to repo **Settings → Pages → Source: GitHub Actions**. The included workflow (`.github/workflows/pages.yml`) runs the tests and deploys on every push to `main`.
+**Netlify** (hosts the live site): drag the folder onto <https://app.netlify.com/drop>, connect the repo, or run `npx netlify-cli deploy --prod --dir .`. `netlify.toml` and `_headers` are included.
 
-**Netlify**: drag the folder onto <https://app.netlify.com/drop> (or connect the repo; `netlify.toml` and `_headers` are included).
+**GitHub Pages**: Settings → Pages → Source: *Deploy from a branch* (`main`, `/`). The included workflow (`.github/workflows/tests.yml`) only runs the tests.
 
 **Vercel**: `npx vercel --prod` in this folder (`vercel.json` adds the security headers).
 
